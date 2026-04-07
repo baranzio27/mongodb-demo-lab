@@ -1,65 +1,98 @@
-import Image from "next/image";
+import Link from "next/link";
 
 export default function Home() {
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+
+    <main className="p-10">
+
+      <h1 className="text-4xl font-bold mb-2">
+        MongoDB Demo Lab
+      </h1>
+
+      <div className="bg-blue-50 border border-blue-200 p-4 rounded mb-8">
+  <p className="text-sm text-gray-700">
+    This demo lab simulates enterprise MongoDB pre-sales scenarios including 
+    Customer 360, schema modernization, and architecture recommendation.
+  </p>
+</div>
+
+      <p className="text-gray-600 mb-10">
+        Enterprise MongoDB Pre-Sales Demonstrations
+      </p>
+
+
+      <div className="grid grid-cols-3 gap-6">
+
+
+        <Link href="/customer360">
+
+          <div className="bg-white p-6 rounded-lg shadow hover:shadow-md cursor-pointer">
+
+            <h2 className="text-xl font-semibold mb-2">
+              Customer 360
+            </h2>
+
+            <p className="text-gray-600 text-sm">
+              Unified customer profile using MongoDB document model
+            </p>
+
+          </div>
+
+        </Link>
+
+
+        <Link href="/schema">
+
+          <div className="bg-white p-6 rounded-lg shadow hover:shadow-md cursor-pointer">
+
+            <h2 className="text-xl font-semibold mb-2">
+              Schema Comparison
+            </h2>
+
+            <p className="text-gray-600 text-sm">
+              Relational vs MongoDB document model
+            </p>
+
+          </div>
+
+        </Link>
+
+
+        <Link href="/architecture">
+
+          <div className="bg-white p-6 rounded-lg shadow hover:shadow-md cursor-pointer">
+
+            <h2 className="text-xl font-semibold mb-2">
+              Architecture Generator
+            </h2>
+
+            <p className="text-gray-600 text-sm">
+              Generate enterprise MongoDB architecture
+            </p>
+
+          </div>
+
+        </Link>
+
+
+      </div>
+      <div className="mt-12">
+
+<h2 className="text-2xl font-semibold mb-4">
+Business Value Demonstrated
+</h2>
+
+<ul className="space-y-2 text-gray-600">
+<li>• Customer 360 using MongoDB document model</li>
+<li>• Schema modernization from relational databases</li>
+<li>• Scalable architecture recommendations</li>
+<li>• Real-time customer insights</li>
+</ul>
+
+</div>
+
+    </main>
+
   );
 }
